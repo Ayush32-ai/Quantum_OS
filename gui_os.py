@@ -80,7 +80,7 @@ class QuantumOSGUI:
         self.kernel = QuantumKernel(num_qubits=100)
         self.scheduler = QubitScheduler()
         self.error_corrector = AdaptiveErrorCorrection()
-        self.evolution_engine = EvolutionEngine()
+        self.evolution_engine = EvolutionEngine(use_ml=True)  # REAL AI ENABLED!
         self.executor = QuantumExecutor(self.kernel)
         
         self.kernel.scheduler = self.scheduler
